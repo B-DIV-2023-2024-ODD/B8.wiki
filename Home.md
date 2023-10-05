@@ -22,6 +22,15 @@
 |01|Device should be semi-automatic|
 |02|Device should have temperature sensor|
 |03|Device should have a LPG detector|
-|04|Device should be under 7000rs|
-|05|
-
+|04|Device should operated manually annd by app|
+|05|Device should be portable|
+###  PROBLEM DEFINATION 1
+   __Design a semi-automatic window system which has a temperature senor, LPG gas detector, which should be operated manually or by an app and the device should be portable_
+## IDENTIFYING CONSTRAINTS
+|SL.NO|CONSTRAINTS|
+|-----|-----------|
+|01|Device should be of less weight|
+|02|Device cost should be under 7000rs|
+|03|Device should be of 12inch x 12inch x 12inch|
+PROBLEM DEFINATION 2
+    _Design a semi-automatic window system which has a temperature and LPG detector which is to be manually operated and is of less weight whose cost is under 7000rs and the Device should'nt exceed the dimensions of 12inch x 12inch x 12inch_
