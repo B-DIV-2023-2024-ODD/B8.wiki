@@ -32,5 +32,13 @@
 |01|Device should be of less weight|
 |02|Device cost should be under 7000rs|
 |03|Device should be of 12inch x 12inch x 12inch|
-PROBLEM DEFINATION 2
-    _Design a semi-automatic window system which has a temperature and LPG detector which is to be manually operated and is of less weight whose cost is under 7000rs and the Device should'nt exceed the dimensions of 12inch x 12inch x 12inch_
+### PROBLEM DEFINATION 2
+__Design a semi-automatic window system which has a temperature and LPG detector which is to be manually operated and is of less weight whose cost is under 7000rs and the Device should'nt exceed the dimensions of 12inch x 12inch x 12inch
+## ESTABLISH FUNCTIONS
+|SL.NO|FUNCTIONS|
+|-----|---------|
+|01|Device should operate during high temperature and LPG leakage|
+|02|Device should have an obstacle device|
+|03|Alert the user if the window is open when nobody is in home|
+### PROBLEM DEFINATION 3
+__Design a semi-automatic window system which has a temperature and LPG detector which is to be manually operated and is of less weight whose cost is under 7000rs and the Device should'nt exceed the dimension of 12inch each and the device should operate during high temperature and also detect LPG leakage and have a obstacle identifier sensor to avoid any harm to the children and also warn the user if the window is open when nobody is in home.
