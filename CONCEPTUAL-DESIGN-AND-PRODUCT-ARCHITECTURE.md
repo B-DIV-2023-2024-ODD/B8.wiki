@@ -13,5 +13,6 @@
 |10|Timer can be kept to keep the window open|
 
 ## 2.2 FUNCTION TREE
+![Screenshot (220)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/5533e664-f1d3-45eb-ba83-bd4d40825fdd)
 
 
