@@ -14,6 +14,7 @@
 
 ## 2.2 FUNCTION TREE
 
+
 ## 2.3 SUB-SYSTEMS IDENTIFIED
   01. Alerting Systems
   02. Opening Closing Of Window
@@ -45,6 +46,20 @@
   |||![download (23)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/8f3a3d3c-44c7-4e2f-a293-580cd63a6016)|![download (22)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/93f89d37-2bc4-4b67-9591-abbf6b7e9f02)|![images (9)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/151cc2db-9ad5-476d-be3e-4185bb2c68ef)|
 
 ## 2.6 CONCEPT GENERATION:
+   ### CONCEPT 1.1
+   ### ELECTRIC POWERED
+![CONCEPT 1](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/19769b14-5c65-4377-9a0e-c2510d557c91)
+   ### CONCEPT 1.2
+   ### SOLAR POWERED
+![CONCEPT 2](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/907be632-dad8-40ec-9a6c-7d50528be4ca)
+
+## WORKING MECHANISM:
+   ### OPENING MECHANISM
+![OPENING MECHANISM](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/b3996ac6-06ac-403a-9b21-81239a87231e)
+   ### CLOSING MECHANISM
+![CLOSING MECHANISM](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/7ae64dd9-7f87-4a36-8932-c1eda854fa4e)
+
+
 
 
 
