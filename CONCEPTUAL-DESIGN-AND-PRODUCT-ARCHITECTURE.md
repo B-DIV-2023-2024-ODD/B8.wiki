@@ -13,7 +13,7 @@
 |10|Timer can be kept to keep the window open|
 
 ## 2.2 FUNCTION TREE
-
+![Screenshot (224)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/170ba3bc-ea07-4d71-9d6b-44a18a6107d8)
 
 ## 2.3 SUB-SYSTEMS IDENTIFIED
   01. Alerting Systems
