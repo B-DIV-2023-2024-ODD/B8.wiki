@@ -42,7 +42,7 @@
   |||![download (18)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/60b06ce6-3c09-433c-9db0-5a506e0f1fa1)|![download (16)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/38d95b3b-a427-4442-ae25-80d21e27ca27)|![download (17)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/3814ba6a-6d48-4612-bfe1-32f0aed9e064)|
   |10|OBSTACLE DETECTION SENSOR|Ultrasonic Sensor| Infrared Sensor|LIDAR Sensor|
   |||![download (19)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/0dac2318-a1e6-4086-b15c-47735079f6dc)|![download (20)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/2e3cff9f-3532-4dd0-97e5-032d1d59c838)|![download (21)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/08652dee-9048-4558-a29a-2ca484650107)|
-  |11|ALERTING|Buzzers|LED's|LCD Screen|
+  |11|ALERTING|Buzzers|LCD SCREEN|LED's|
   |||![download (23)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/8f3a3d3c-44c7-4e2f-a293-580cd63a6016)|![download (22)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/93f89d37-2bc4-4b67-9591-abbf6b7e9f02)|![images (9)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/151cc2db-9ad5-476d-be3e-4185bb2c68ef)|
 
 ## 2.6 CONCEPT GENERATION:
