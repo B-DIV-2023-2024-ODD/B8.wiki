@@ -59,6 +59,12 @@
    ### OPENING MECHANISM
 ![CLOSING MECHANISM](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/7ae64dd9-7f87-4a36-8932-c1eda854fa4e)
 
+## CONCEPT 2
+![CONCEPT 3](https://github.com/B-DIV-2023-2024-ODD/B8/assets/101041536/89bfa824-87a2-4a48-a8b9-7c716e19eca3)
+
+
+
+
 
 
 
