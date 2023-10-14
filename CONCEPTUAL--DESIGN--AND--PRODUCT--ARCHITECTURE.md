@@ -12,3 +12,6 @@
 |08|If there is any fire the window should shut itself to avoid the spread the fire|
 |09|Window should open and close fast|
 |10|Timer can be kept to keep the window open|
+
+2.2 FUNCTION TREE
+![Screenshot (1)](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/6cff5bf3-7914-4b09-a4cb-23a1c5611dbc)
