@@ -30,8 +30,7 @@ ESTABLISHING MEANS-MORPHOLOGICAL CHART
 |-----|---------|------|------|------|
 |01|WINDOW MATERIAL|VINYL ![Poly-Vinyl-Chloride-WindVinyl-UPVC-Profiles-for-Doors](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/f4428949-68ff-4605-9b85-10d2e65f1ba0)|ALUMINIUM ![al-architectural-profile-1](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/5a20446c-59e3-4b36-8ca2-4c8f5c5ef8b6)|STEEL ![images](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/166deaf4-1dbe-4209-8d6f-17d532d886c7)|
 |02| WINDOW GLASS MATERIAL| GLASS ![glass window material](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/de1dfae1-e11e-46c9-9699-8756a457b075)|ACRYLIC ![acrylic](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/fcb60168-e449-4f06-83f9-fb52a0f6e3d2)|PLASTIC ![plastic-window-glass-frame-vector-39992707](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/1bd30ab2-1c19-4886-a158-5f12f67719ec)|
-
-
-
-
+|03|MOTOR TYPE |SERVO MOTOR ![Screenshot 2023-10-15 121718](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/3f66f06c-fe74-4cf3-b4f5-49d9896b2981)|STEPPER ![DC](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/0b80af6b-e926-4b9d-9586-473b0fe8426c)|DC MOTOR ![DC](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/63da961a-dee7-433e-9d69-149dbc575305)|
+|04|BASE SHAPE|IRON ![Screenshot 2023-10-15 123308](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/0542a99e-7c03-40ee-8725-aa05d1c87073)|PLASTIC ![Screenshot 2023-10-15 123645](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/316f4416-ada2-40d9-8539-6d8f10a2f851)|FIBRE ![Screenshot 2023-10-15 124114](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/00c3db0b-0c41-4385-a892-d4218c38b3ed)|
+|05|USAGE OF ENERGY|SOLAR ENERGY ![Screenshot 2023-10-15 124427](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/329d6a69-7a67-4f5f-8918-5a37da66054b)|ELECTRICAL ENERGY ![Screenshot 2023-10-15 124645](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/e649cdeb-68c1-4b80-a871-1aec11e459fc)|MECHANICAL ENERGY ![Screenshot 2023-10-15 124941](https://github.com/B-DIV-2023-2024-ODD/B8/assets/146052755/a8502820-0380-4dc8-9302-aaf85fb43cf2)|
 
