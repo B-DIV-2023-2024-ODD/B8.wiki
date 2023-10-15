@@ -23,3 +23,11 @@
 |01|Alerting systems|
 |02|Opening closing window|
 |03|Obstacle detection|
+
+ESTABLISHING MEANS-MORPHOLOGICAL CHART
+
+|SL.NO|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|
+|-----|---------|------|------|------|
+|01|WINDOW MATERIAL|VINYL|
+
+
