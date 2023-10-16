@@ -29,3 +29,6 @@
 |10|Efficiency|5|-|+|0|
 |11|Use Of Standards|3|+|++|0|
 |12|Remote Control|4|+|--|+|
+||SCORE(+)||9|11|12|
+||SCORE(-)||6|5|1|
+||TOTAL||15|16|13|
